@@ -499,7 +499,7 @@ document.addEventListener("DOMContentLoaded", function () {
       payload.habit = surveyForm.querySelector("#habit").value.trim();
 
       try {
-        const result = await apiRequest([API_BASE + "/api/survey.php", API_BASE + "/api/survey"], {
+        const result = await apiRequest(["/api/survey.php", "/api/survey"], {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload)
@@ -545,7 +545,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
       countEl.textContent = "Loading responses...";
       try {
-        const rows = await apiRequest([API_BASE + "/api/responses.php?password=" + encodeURIComponent(pw), API_BASE + "/api/responses"], {
+        const rows = await apiRequest(["/api/responses.php?password=" + encodeURIComponent(pw), "/api/responses"], {
           headers: { "X-Access-Password": pw }
         });
         showPanel(true);
@@ -583,7 +583,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (!pw) return;
         loginStatus.textContent = "Checking password...";
         try {
-          await apiRequest([API_BASE + "/api/login.php", API_BASE + "/api/login"], {
+          await apiRequest(["/api/login.php", "/api/login"], {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ password: pw })
