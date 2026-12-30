@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A short survey about real-life energy and conservation habits. Only answers are stored, with no date or time.">
+  <title>Green Living Survey | TerraPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span> TerraPulse</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="green-energy.html">Green Energy</a></li>
+        <li><a href="conservation.html">Conservation</a></li>
+        <li><a href="quest.html">Green Quest</a></li>
+        <li><a href="survey.html" class="active">Survey</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="index.html#take-action">Take Action</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Your real life, our research</span>
+        <h1>Green Living Survey</h1>
+        <p>Answer a few quick questions about the energy and habits you see in everyday life. Your responses help us understand how green ideas work outside the classroom.</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Your Answers</span><span>Real Life Habits</span><span>Name And Age</span><span>No Date Or Time</span><span>Green Choices</span><span>Better Research</span><span>Your Answers</span><span>Real Life Habits</span><span>Name And Age</span><span>No Date Or Time</span><span>Green Choices</span><span>Better Research</span>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">01 / Five quick questions</span>
+          <h2>Tell us how you live</h2>
+          <p>There are no right or wrong answers. Choose what is closest to your real routine.</p>
+        </div>
+
+        <form class="survey-form reveal" id="survey-form">
+          <div class="survey-identity">
+            <div>
+              <label for="student-name"><strong>Your name</strong></label>
+              <input type="text" id="student-name" name="name" maxlength="60" required placeholder="Enter your name">
+            </div>
+            <div>
+              <label for="student-age"><strong>Your age</strong></label>
+              <input type="number" id="student-age" name="age" min="5" max="100" required placeholder="Enter your age">
+            </div>
+          </div>
+
+          <fieldset class="survey-question">
+            <legend>1. What mainly powers your home?</legend>
+            <div class="survey-options">
+              <label class="survey-option"><input type="radio" name="energy_source" value="Grid electricity" required><span>Grid electricity</span></label>
+              <label class="survey-option"><input type="radio" name="energy_source" value="Solar power"><span>Solar power</span></label>
+              <label class="survey-option"><input type="radio" name="energy_source" value="Wind power"><span>Wind power</span></label>
+              <label class="survey-option"><input type="radio" name="energy_source" value="Not sure"><span>Not sure</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="survey-question">
+            <legend>2. How do you usually travel for short trips?</legend>
+            <div class="survey-options">
+              <label class="survey-option"><input type="radio" name="transport" value="Walk or cycle" required><span>Walk or cycle</span></label>
+              <label class="survey-option"><input type="radio" name="transport" value="Public transport"><span>Public transport</span></label>
+              <label class="survey-option"><input type="radio" name="transport" value="Private vehicle"><span>Private vehicle</span></label>
+              <label class="survey-option"><input type="radio" name="transport" value="Mixed"><span>Mixed</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="survey-question">
+            <legend>3. Do you separate wet and dry waste at home or school?</legend>
+            <div class="survey-options">
+              <label class="survey-option"><input type="radio" name="waste_segregation" value="Always" required><span>Always</span></label>
+              <label class="survey-option"><input type="radio" name="waste_segregation" value="Sometimes"><span>Sometimes</span></label>
+              <label class="survey-option"><input type="radio" name="waste_segregation" value="Never"><span>Never</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="survey-question">
+            <legend>4. Do you save or reuse water in daily life?</legend>
+            <div class="survey-options">
+              <label class="survey-option"><input type="radio" name="water_saving" value="Yes, regularly" required><span>Yes, regularly</span></label>
+              <label class="survey-option"><input type="radio" name="water_saving" value="Sometimes"><span>Sometimes</span></label>
+              <label class="survey-option"><input type="radio" name="water_saving" value="No"><span>No</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="survey-question">
+            <legend>5. If you could install solar power, would you?</legend>
+            <div class="survey-options">
+              <label class="survey-option"><input type="radio" name="solar_interest" value="Yes" required><span>Yes</span></label>
+              <label class="survey-option"><input type="radio" name="solar_interest" value="Maybe"><span>Maybe</span></label>
+              <label class="survey-option"><input type="radio" name="solar_interest" value="No"><span>No</span></label>
+            </div>
+          </fieldset>
+
+          <div class="survey-question">
+            <label for="habit"><strong>6. One green habit you would like to adopt (optional)</strong></label>
+            <textarea id="habit" name="habit" rows="3" maxlength="300" placeholder="For example: carrying a reusable bottle every day"></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Submit response</button>
+          <div class="survey-status" id="survey-status" role="status"></div>
+          <p class="survey-note">Your name, age and answers are saved for this project. No email, date or time is stored. <a class="quest-link" href="responses.html" style="margin-top:0;">View saved responses</a></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span> TerraPulse</a>
+        <p style="margin-top:14px;">An educational website about renewable energy and the everyday choices that protect our environment.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="green-energy.html">Green Energy</a></li>
+          <li><a href="conservation.html">Conservation</a></li>
+          <li><a href="quest.html">Green Quest</a></li>
+          <li><a href="survey.html">Survey</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="index.html#take-action">Take Action</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Privacy</h4>
+        <p>Survey responses store a name, age and answers. No email, date or time is recorded.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">&copy; 2026 TerraPulse. Made for a sustainable tomorrow.</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

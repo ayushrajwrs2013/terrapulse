@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore an interactive green energy map. Move your explorer, discover six locations and unlock facts about clean power and conservation.">
+  <title>Green Quest | TerraPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span> TerraPulse</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="green-energy.html">Green Energy</a></li>
+        <li><a href="conservation.html">Conservation</a></li>
+        <li><a href="quest.html" class="active">Green Quest</a></li>
+        <li><a href="survey.html">Survey</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="index.html#take-action">Take Action</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Interactive expedition</span>
+        <h1>Green Quest</h1>
+        <p>Step into the map, guide your explorer across the landscape and uncover six green energy and conservation locations. Every discovery unlocks a new fact and a link to the full research.</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Explore</span><span>Discover</span><span>Learn</span><span>Collect Facts</span><span>Complete The Map</span><span>Protect The Planet</span><span>Explore</span><span>Discover</span><span>Learn</span><span>Collect Facts</span><span>Complete The Map</span><span>Protect The Planet</span>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">01 / Play the map</span>
+          <h2>Your expedition starts here</h2>
+          <p>Use the arrow keys or W A S D to move. You can also click any reachable tile to walk there automatically. Cross the river using the bridge to reach the eastern side of the map.</p>
+        </div>
+
+        <div class="quest-layout reveal">
+          <div class="quest-stage">
+            <div class="quest-hud">
+              <span class="hud-chip">Explorer <strong>Visitor 01</strong></span>
+              <span class="hud-chip">Moves <strong id="hud-moves">0</strong></span>
+              <span class="hud-chip">Discovered <strong id="hud-found">0 / 6</strong></span>
+            </div>
+
+            <div class="quest-board-wrap">
+              <div class="quest-board" id="quest-board" tabindex="0" aria-label="Interactive green energy map"></div>
+            </div>
+
+            <div class="quest-controls">
+              <p class="quest-help">Move with <kbd>&#8592;</kbd> <kbd>&#8593;</kbd> <kbd>&#8595;</kbd> <kbd>&#8594;</kbd> or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>. Click a tile to auto-walk. Step onto a glowing marker to unlock its information.</p>
+              <div class="dpad" aria-label="Movement controls">
+                <button class="up" data-dir="up" aria-label="Move up">&#8593;</button>
+                <button class="left" data-dir="left" aria-label="Move left">&#8592;</button>
+                <button class="right" data-dir="right" aria-label="Move right">&#8594;</button>
+                <button class="down" data-dir="down" aria-label="Move down">&#8595;</button>
+              </div>
+            </div>
+
+            <div class="quest-map-key">
+              <span>Land</span>
+              <span class="key-water">River</span>
+              <span class="key-mountain">Mountains</span>
+              <span class="key-bridge">Bridge</span>
+              <span>Discovery point</span>
+            </div>
+          </div>
+
+          <aside class="quest-panel" aria-live="polite">
+            <span class="section-label">Mission log</span>
+            <h3 id="quest-title">Ready, explorer?</h3>
+            <p class="quest-sub" id="quest-sub">Base camp &middot; Start here</p>
+            <p id="quest-text">Six discovery points are hidden across the map. Walk onto a glowing marker to read about clean energy and conservation, then follow the link to explore the full research.</p>
+            <p class="quest-fact" id="quest-fact" hidden></p>
+            <a class="quest-link" id="quest-link" href="green-energy.html" hidden>Open the full research</a>
+            <div class="quest-progress" aria-label="Quest progress"><span id="quest-progress-bar"></span></div>
+            <ul class="quest-log" id="quest-log"></ul>
+            <button class="btn btn-outline" id="quest-reset" style="margin-top:18px;">Restart quest</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:#fff;border-block:1px solid var(--line);">
+      <div class="container prose reveal">
+        <span class="section-label">02 / Field guide</span>
+        <h2>What you will discover</h2>
+        <p>The map is a game, but every location is real. Solar farms convert sunlight into electricity, wind ridges harness moving air, forests store carbon, rivers generate hydropower, recycling hubs keep materials in use and laboratories design the clean technologies of tomorrow.</p>
+        <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="green-energy.html" class="btn btn-primary">Study green energy</a>
+          <a href="conservation.html" class="btn btn-outline">Study conservation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span> TerraPulse</a>
+        <p style="margin-top:14px;">An educational website about renewable energy and the everyday choices that protect our environment.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="green-energy.html">Green Energy</a></li>
+          <li><a href="conservation.html">Conservation</a></li>
+          <li><a href="quest.html">Green Quest</a></li>
+          <li><a href="survey.html">Survey</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="index.html#take-action">Take Action</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Mission</h4>
+        <p>Discover six locations, unlock the facts and share what you learn with someone else.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">&copy; 2026 TerraPulse. Made for a sustainable tomorrow.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

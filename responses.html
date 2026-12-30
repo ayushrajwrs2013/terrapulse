@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View the anonymous survey responses stored locally for the TerraPulse project. No date or time is recorded.">
+  <title>Survey Responses | TerraPulse</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span> TerraPulse</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="green-energy.html">Green Energy</a></li>
+        <li><a href="conservation.html">Conservation</a></li>
+        <li><a href="quest.html">Green Quest</a></li>
+        <li><a href="survey.html" class="active">Survey</a></li>
+        <li><a href="team.html">Our Team</a></li>
+        <li><a href="index.html#take-action">Take Action</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Local project database</span>
+        <h1>Survey Responses</h1>
+        <p>Every submitted survey answer is stored here. The database keeps the visitor's name, age and choices only — no email address, date or time.</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Stored Locally</span><span>Name</span><span>Age</span><span>Answers</span><span>No Date</span><span>No Time</span><span>Stored Locally</span><span>Name</span><span>Age</span><span>Answers</span><span>No Date</span><span>No Time</span>
+      </div>
+    </div>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">01 / Saved records</span>
+          <h2>Collected responses</h2>
+          <p id="response-count">Enter password to view responses.</p>
+        </div>
+
+        <form class="survey-form reveal" id="responses-login" style="max-width:520px;">
+          <div class="survey-question" style="margin:0;">
+            <label for="responses-password"><strong>Password</strong></label>
+            <p style="margin:6px 0 12px;color:#5b6b63;">Responses are protected so only people with the password can view them.</p>
+            <input type="password" id="responses-password" placeholder="Enter password" required>
+          </div>
+          <button class="btn btn-primary" type="submit">Unlock responses</button>
+          <div class="survey-status" id="responses-login-status" role="status"></div>
+        </form>
+
+        <div id="responses-panel" hidden>
+          <div class="table-wrap reveal visible">
+            <table>
+              <thead>
+                <tr>
+                  <th>Name</th><th>Age</th><th>Home power</th><th>Travel</th><th>Waste</th><th>Water</th><th>Solar</th><th>Habit</th>
+                </tr>
+              </thead>
+              <tbody id="responses-body">
+                <tr><td colspan="8">No responses yet.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap;">
+            <button class="btn btn-outline" id="responses-refresh" type="button">Refresh list</button>
+            <button class="btn btn-outline" id="responses-logout" type="button">Lock</button>
+            <a href="survey.html" class="btn btn-primary">Take the survey</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span> TerraPulse</a>
+        <p style="margin-top:14px;">An educational website about renewable energy and the everyday choices that protect our environment.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="green-energy.html">Green Energy</a></li>
+          <li><a href="conservation.html">Conservation</a></li>
+          <li><a href="quest.html">Green Quest</a></li>
+          <li><a href="survey.html">Survey</a></li>
+          <li><a href="team.html">Our Team</a></li>
+          <li><a href="index.html#take-action">Take Action</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Database</h4>
+        <p>Stored in the local SQLite file <strong>survey.db</strong> beside this website.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">&copy; 2026 TerraPulse. Made for a sustainable tomorrow.</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

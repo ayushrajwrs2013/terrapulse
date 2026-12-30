@@ -1,0 +1,1 @@
+window.TERRAPULSE_API_BASE = "";
